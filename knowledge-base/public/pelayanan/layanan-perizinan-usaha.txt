@@ -1,0 +1,18 @@
+[Halaman 1]
+INFORMASI LAYANAN PERIZINAN BERUSAHA TERINTEGRASI (OSS-RBA)
+Nomor Dokumen: SP/PTSP/05/2026 | Versi: 1.4 | Unit: Dinas Penanaman Modal dan PTSP
+
+Bagian 1 - Persyaratan Pendaftaran Nomor Induk Berusaha (NIB)
+1. KTP elektronik penanggung jawab atau direktur badan usaha.
+2. Nomor Pokok Wajib Pajak (NPWP) pribadi atau badan usaha yang berstatus valid.
+3. Alamat email aktif dan nomor telepon seluler untuk aktivasi akun OSS.
+4. Kode Klasifikasi Baku Lapangan Usaha Indonesia (KBLI) 5 digit yang sesuai bidang usaha.
+5. Untuk badan usaha (PT/CV/Yayasan): Akta Pendirian dan SK Pengesahan Kemenkumham.
+
+Bagian 2 - Klasifikasi Risiko dan Waktu Layanan
+1. Risiko Rendah: NIB terbit otomatis secara elektronik dalam 15–30 menit setelah pengisian data lengkap.
+2. Risiko Menengah Rendah: NIB dan Sertifikat Standar terverifikasi mandiri terbit dalam 1 hari kerja.
+3. Risiko Menengah Tinggi dan Tinggi: Memerlukan verifikasi teknis instansi terkait dengan estimasi 3 sampai 7 hari kerja setelah persyaratan teknis diunggah lengkap.
+
+Bagian 3 - Biaya Layanan
+Penerbitan NIB melalui sistem OSS-RBA tidak dipungut biaya (Gratis / Rp 0). Apabila terdapat izin teknis khusus yang dikenakan Retribusi Daerah (misalnya Persetujuan Bangunan Gedung / PBG), besaran retribusi dihitung resmi melalui sistem dan disetorkan langsung ke Kas Daerah melalui kanal pembayaran non-tunai resmi.

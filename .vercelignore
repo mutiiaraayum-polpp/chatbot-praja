@@ -1,0 +1,6 @@
+# Jangan sertakan dokumen mentah internal/ekstraksi ke deployment publik Vercel.
+# Runtime hanya membutuhkan src/generated/kb-index.json yang dibundel di server.
+knowledge-base/internal/
+scripts/.cache/
+.env
+.env*.local
